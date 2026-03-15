@@ -1,1 +1,0 @@
-/home/sucryan/.bashrc: line 137: 337458 Killed                  "$CONDA_EXE" "$@"
